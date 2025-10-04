@@ -1,0 +1,7 @@
+query GetClient($id: String!) {
+    client(id: $id) {
+        id
+        name
+        age
+    }
+}
